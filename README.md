@@ -4,8 +4,6 @@
 
 - Arthur Boaventura Riesco
 
-> Altere esta seção caso o trabalho tenha mais integrantes.
-
 ## Tema escolhido
 
 Sistema de monitoramento de sensores de umidade do solo para pequenas propriedades agrícolas.
@@ -239,33 +237,10 @@ Ela permite os métodos:
 GET, POST, PUT, DELETE, OPTIONS
 ```
 
-## Prints da aplicação funcionando
-
-Inclua aqui os prints antes de enviar no GitHub:
-
-```text
-docs/print-dashboard.png
-docs/print-cadastro.png
-docs/print-edicao.png
-docs/print-postman.png
-```
 
 ## Link do vídeo explicativo
 
-Cole aqui o link do vídeo:
-
 ```text
-https://...
+https://youtu.be/7tCTtXezXo0
 ```
 
-## Observações para entrega
-
-Não envie ao GitHub:
-
-- `node_modules`
-- `frontend/dist`
-- `backend/target`
-- arquivos `.env` com senhas reais
-- arquivos temporários da IDE
-
-O repositório deve conter o código do front-end, back-end, script SQL, README, `.gitignore`, prints e link do vídeo.
